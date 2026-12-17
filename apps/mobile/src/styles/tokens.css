@@ -1,0 +1,87 @@
+:root {
+  color-scheme: light;
+
+  /* Typography: system fonts with platform fallback */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
+    "PingFang SC", "Hiragino Sans GB", "Segoe UI", "Microsoft YaHei", sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC",
+    "Hiragino Sans GB", "Segoe UI", "Microsoft YaHei", sans-serif;
+  --text-caption-2: 11px;
+  --text-caption-1: 12px;
+  --text-footnote: 13px;
+  --text-subhead: 15px;
+  --text-callout: 16px;
+  --text-body: 17px;
+  --text-title-3: 20px;
+  --text-title-2: 22px;
+  --text-title-1: 28px;
+  --text-large-title: 34px;
+
+  /* Apple-inspired system palette, tuned to stay quiet on this prototype */
+  --color-backdrop: #e7e7eb;
+  --color-canvas: #f2f2f7;
+  --color-canvas-deep: #e5e5ea;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f8f8fa;
+  --color-surface-tint: #f3f7f8;
+  --color-fill: rgba(118, 118, 128, 0.12);
+  --color-fill-strong: rgba(118, 118, 128, 0.18);
+  --color-ink: #1c1c1e;
+  --color-ink-secondary: #636366;
+  --color-muted: #8e8e93;
+  --color-quiet: #aeaeb2;
+  --color-border: rgba(60, 60, 67, 0.14);
+  --color-border-strong: rgba(60, 60, 67, 0.24);
+  --color-separator: rgba(60, 60, 67, 0.16);
+  --color-primary: #2c6f86;
+  --color-primary-strong: #22596c;
+  --color-primary-soft: #e7f0f3;
+  --color-primary-faint: #f3f8f9;
+  --color-teal: #3d7766;
+  --color-teal-soft: #e9f2ee;
+  --color-amber: #9b6418;
+  --color-amber-soft: #f8f0e4;
+  --color-danger: #c93b36;
+  --color-danger-soft: #faecea;
+  --color-success: #33795a;
+  --color-success-soft: #e9f3ed;
+  --color-call: #111214;
+  --color-call-surface: rgba(255, 255, 255, 0.09);
+  --color-call-surface-strong: rgba(255, 255, 255, 0.15);
+  --color-call-border: rgba(255, 255, 255, 0.14);
+  --color-call-muted: rgba(255, 255, 255, 0.64);
+  --color-white: #ffffff;
+
+  /* Elevation: mostly flat grouped surfaces; shadow reserved for floating layers */
+  --shadow-frame: 0 28px 80px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.025);
+  --shadow-control: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-floating: 0 18px 54px rgba(0, 0, 0, 0.18), 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  /* Continuous-feeling geometry: a restrained radius scale */
+  --radius-small: 8px;
+  --radius-control: 12px;
+  --radius-group: 16px;
+  --radius-card: 20px;
+  --radius-sheet: 28px;
+  --radius-device: 44px;
+  --radius-pill: 999px;
+
+  /* 8pt layout grid; half-step is only used inside dense controls */
+  --space-half: 4px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-7: 64px;
+
+  --frame-width: 430px;
+  --topbar-min-height: 56px;
+  --touch-target: 44px;
+  --motion-fast: 120ms;
+  --motion-standard: 220ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
