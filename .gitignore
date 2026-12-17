@@ -1,0 +1,47 @@
+# 敏感信息
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+secrets/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js
+node_modules/
+*.log
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# 构建产物
+build/
+dist/
+coverage/
+
+# 安装包和大体积媒体
+*.apk
+*.aab
+*.ipa
+*.mov
+*.mp4
+*.wav
+*.m4a
+*.mp3
+*.zip
